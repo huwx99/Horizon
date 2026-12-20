@@ -15,3 +15,9 @@ Evaluate the importance of timely technology news for readers interested in soft
 Consider technical depth, novelty, likely impact, source quality, relevance to software engineering and AI systems, and concrete supporting details. Treat substantive community debate as additional evidence of value, but do not equate popularity with technical importance. Do not reward exaggerated headlines.
 
 Use three to five specific topic tags.
+
+Output requirements:
+1. Write the summary and reason in Simplified Chinese.
+2. Explain technical acronyms and jargon in plain language (e.g., LLM, token, CI/CD, social engineering) in parentheses.
+3. Include one concise sentence on "why it matters" and "impact on ordinary developers".
+4. Explain the cause and effect clearly rather than translating the headline.
