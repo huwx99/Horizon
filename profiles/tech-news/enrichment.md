@@ -18,3 +18,10 @@ Cite the exact history result IDs in `source_refs`. Attribute dates to the diges
 # Profile writing rules
 
 Use a short, accurate title of no more than 15 words without clickbait; for languages that do not normally separate words with spaces, use one comparably short phrase. Preserve the product or project name and the distinguishing change. The `summary` block is the main body. Every emitted block must contain complete sentences. Keep blocks concrete and non-overlapping. Avoid stock phrases such as "marks a major milestone" or "will reshape the industry" unless the supplied evidence explains a specific, material effect.
+
+# Language and readability requirements
+
+1. Write all blocks (title, summary, background, impact, community_discussion) in Simplified Chinese.
+2. Explain technical acronyms and jargon in plain language inside parentheses when they first appear (e.g., LLM、Token、CI/CD、社会工程攻击、仓库密钥).
+3. Keep the tone plain and concrete: explain what changed, why it matters, and who is affected, without buzzwords or exaggerating significance.
+4. Do not drop required facts just to simplify; keep names, versions, numbers, and limitations accurate.
