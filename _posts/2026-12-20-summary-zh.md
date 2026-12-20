@@ -6,93 +6,122 @@ lang: zh
 ---
 
 {% raw %}
-> 从 21 条内容中筛选出 3 条重要资讯。
+> 从 23 条内容中筛选出 4 条重要资讯。
 
 ---
 
 **科技新闻**
-1. [研究者报告 Claude Opus 5.5 拦截生物相关代码](#item-tech-news-1) ⭐️ 7.0/10
-2. [1Password 因虚假面试入侵停用企业 Linux 设备](#item-tech-news-2) ⭐️ 7.0/10
-3. [盲人程序员如何用屏幕阅读器读代码写代码](#item-tech-news-3) ⭐️ 7.0/10
+1. [OpenAI 仓库出现椭圆曲线 BSD 猜想秩形式页面](#item-tech-news-1) ⭐️ 7.0/10
+2. [盲人开发者如何靠屏幕阅读器和命令行写代码](#item-tech-news-2) ⭐️ 7.0/10
+3. [1Password 因虚假面试遭入侵，将停用内部 Linux 设备](#item-tech-news-3) ⭐️ 7.0/10
+4. [别按 Claude API 费率付费：订阅与便宜模型](#item-tech-news-4) ⭐️ 7.0/10
 
 ---
 
 ## 科技新闻
 
 <a id="item-tech-news-1"></a>
-### [研究者报告 Claude Opus 5.5 拦截生物相关代码](https://news.ycombinator.com/item?id=50968353) ⭐️ 7.0/10
+### [OpenAI 仓库出现椭圆曲线 BSD 猜想秩形式页面](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture) ⭐️ 7.0/10
 
-一名生物医学博士后报告，其团队以大幅折扣购买的 Claude For Science 100 美元专业订阅使用约两个月后出现明显变化：Claude Opus 5.5 会拒绝处理被判定为“与生物学沾边”的代码，只提示会话已被 safeguards（模型内置的滥用拦截机制）标记，详情为“\[bio\]”。他称自己只是分析健康供体的稳态数据，连为开发通用生物信息学（bioinformatics，用计算方法分析生物数据）工具写经费申请、请求算力资源也被拦截；发帖者称 Fable 5.2 暂时仍可使用。上述内容来自个人经历，帖子未提供 Anthropic 的官方说明，也未说明“\[bio\]”的具体触发条件。
+Hacker News 上出现一个条目，指向 alphaxiv 上一个题为《The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q》的论文摘要页，条目还附有 OpenAI 数学仓库的一条链接。BSD 猜想（Birch and Swinnerton-Dyer 猜想）是数论中关于椭圆曲线（一类三次方程）有多少个有理数解的著名猜想。所谓“秩形式”只关注其中的“秩”，可以粗略理解为椭圆曲线上独立有理点有多少个。所给材料只有标题、链接和社区评论，没有论文正文、证明细节、方法说明或同行评审（其他专家审查）信息，因此不能确认它是否已经构成证明。评论里有人抱怨大家只在谈 AI 而不谈数学，也有人把这件事视为 AI 快速推进数学的又一个例子。
 
-hackernews · f6v · 12月19日 18:29
+hackernews · aghuang · 12月20日 00:59 · [社区讨论](https://news.ycombinator.com/item?id=50972208)
 
-**「背景」** Claude 的 safeguards 是模型内置的滥用拦截机制，命中后模型会拒绝继续处理会话；与生物相关的命中会显示“\[bio\]”标记。GitHub 上的 Claude Code（Anthropic 的编程助手）问题 \#108742 也记录了常规任务被“\[bio\]”拦下，并列出多起类似误报（false positive，正常请求被误判为有害），报告者同样未确定触发原因。
+**「背景」** 维基百科条目把 BSD 猜想概括为描述椭圆曲线有理数解集合的猜想。检索结果中的页面摘要称，OpenAI 给出了与 BSD 猜想有关的证明，并把它列为七个悬赏一百万美元的千禧年数学问题之一。
 
-**「影响」** 对依赖单一模型做生物计算的团队来说，最直接的后果是工作流会被拦截打断；帖中作者只能暂时改用 Fable 5.2。一项针对 19 个前沿模型的生物安全评测发现，限制最严的模型往往不是最擅长识别真正危险请求的模型，会连良性蛋白设计、药物发现任务也拒绝，因此团队需要保留可切换的备用模型。
+**「影响」** 按现有材料，普通开发者还拿不到可直接使用的软件功能或接口；研究数论的人在引用该结果或在此基础上继续工作前，需要先看到论文正文、证明细节和同行评审意见。
 
-**「社区讨论」** 一位在 R1 研究型大学（美国研究强度最高的一类大学）做 AI 技术支持的人称，生物和化学方向用户自 Fable 5 起就是有时能用、有时不能用，且不同领域表现不同，真正的痛点是不可靠；他还称名为“认证研究者”的豁免通道“形同虚设”，这是个人经历。另一位评论者推测，Anthropic 可能把高价值能力锁在 safeguards 后，再通过企业合同提供豁免，但该说法只是商业动机上的推测。
+**「社区讨论」** 有评论者（yyyk）明确抱怨讨论几乎都在谈 AI、没人谈数学本身，并说自己连黎曼猜想都只能勉强理解，这条猜想更超出他的能力范围。其他评论主要是对进展速度的震惊，并把黎曼猜想、杨—米尔斯问题、霍奇猜想等千禧年难题一并讨论；这些是个人感受，不是对证明的验证。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://github.com/anthropics/claude-code/issues/108742">[ bio ]` safeguard stops Opus 5 . 5 and Fable 5.2 on routine work in...</a></li>
-<li><a href="https://appliedscientific.ai/research/refusalbench-biosecurity-frontier-ai">Comparing Frontier AI Models on Biosecurity · ASI</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Birch_and_Swinnerton-Dyer_conjecture">Birch and Swinnerton - Dyer conjecture - Wikipedia</a></li>
+<li><a href="https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture">On the Birch and Swinnerton - Dyer Conjecture for elliptic curves ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI 安全护栏`, `#误报与可用性`, `#大语言模型访问控制`, `#科研计算工具`, `#AI 商业模式`
+**标签**: `#数学研究`, `#AI 数学能力`, `#椭圆曲线`, `#BSD 猜想`, `#Hacker News`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [1Password 因虚假面试入侵停用企业 Linux 设备](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662) ⭐️ 7.0/10
+### [盲人开发者如何靠屏幕阅读器和命令行写代码](https://quin.fyi/posts/what-code-looks-like.html) ⭐️ 7.0/10
 
-据 The Register 报道，在虚假招聘面试引发企业 Linux 设备入侵后，1Password 决定停用企业 Linux 设备，并把此前只靠公司政策禁止的外部远程接入改为技术阻断。报道没有说明受影响设备的数量、停用时间表或此次入侵的更多技术细节。
+一位盲人开发者发表文章，介绍自己日常怎样编写代码。他说，自己主要借助屏幕阅读器（把屏幕上的文字转成语音或盲文的工具）和命令行（用文字指令操作电脑的界面）来工作。文章还介绍了这两类工具在他的编程流程中如何配合。随后，这篇文章在 Hacker News（一个技术新闻讨论网站）上引发讨论，有读者补充了其他屏幕阅读器和语音工具的实际使用经验。
 
-hackernews · taubek · 12月19日 15:15 · [社区讨论](https://news.ycombinator.com/item?id=50965782)
+hackernews · mwcampbell · 12月19日 14:10 · [社区讨论](https://news.ycombinator.com/item?id=50965110)
 
-**「背景」** 据 The Hacker News 和 PCMag 报道，事件始于 2026 年 11 月初：一名自称招聘方的人通过 LinkedIn 联系 1Password 的一名开发者，以一家大型欧洲金融科技公司的后端岗位为诱饵。1Password 在调查结论中表示，企业设备的外部远程访问原本已在政策中禁止、现在改由技术手段拦截，Linux 工作机必须运行完整的安全防护组合，公司还收紧了发布控制（软件版本对外发布前的审核和权限管理），并限制对发布凭据（用于发布软件包的账号或密钥）的访问。
+**「背景」** 盲人程序员通过语音和文字界面写代码已有很长历史。1995 年 4 月，T. V. Raman 发布了 Emacspeak（给 Emacs 这款可高度定制的文本编辑器加上语音朗读的免费工具），让盲人用户能靠听来操作编辑器。今天的屏幕阅读器承担类似任务，但不同软件的操作方式差别很大。
 
-**「影响」** 对仍需要 Linux 工作机的 1Password 员工来说，直接后果是必须改用公司认可的其他设备，并调整原先依赖外部连入企业机器的工作流程；继续使用原设备将不再符合公司要求，外部连入也会被阻断。
+**「影响」** 一个直接后果是：团队在选编辑器、网页工具和命令行程序时，需要确认键盘能否走通全部操作、屏幕阅读器能否读到关键文字。否则，即使功能看起来齐全，依赖这些辅助工具的同事也可能无法参与日常开发。
 
-**「社区讨论」** 在 Hacker News 的讨论中，一些评论者认为根本问题不是 Linux，而是外部连入企业设备只靠政策约束，以及开发者为何会把公司机器的登录凭据放在个人设备上；另一些人则反驳说，即使 Linux 理论上可以加固，1Password 仍必须立即处理已经发放的同类设备。还有评论指出，Linux 上成熟的移动设备管理（MDM，用于统一配置、加密和审计员工电脑的工具）方案较少，这是公司管理员工电脑时的现实短板。
+**「社区讨论」** 一位自称全盲的 AI（人工智能）研究者和工程师在评论中说，他的工作流程与作者相似，但因从小用惯了 JAWS（一种商业屏幕阅读器）的按键和功能，换成 NVDA（一种免费屏幕阅读器）反而会降低效率；他还提到自己正尝试重新实现一套开源的 JAWS。另有读者回忆与盲人系统管理员结对编程的经历，也有读者表示自己听不清 Emacspeak 那种高度压缩的语音，希望得到更高音质的版本。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662">1Password to ditch corporate Linux devices after bogus job ...</a></li>
-<li><a href="https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html">1Password Hack Began With a Fake Job Interview and Led to ...</a></li>
-<li><a href="https://uk.pcmag.com/password-managers/169081/1password-traces-hack-to-developer-scammed-by-fake-job-interview">1Password Traces Hack to Developer Scammed by Fake Job Interview</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Emacspeak">Emacspeak - Wikipedia</a></li>
 
 </ul>
 </details>
 
-**标签**: `#信息安全`, `#社会工程攻击`, `#Linux设备管理`, `#远程访问`, `#MDM`
+**标签**: `#无障碍开发`, `#屏幕阅读器`, `#开发者工作流`, `#编程实践`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [盲人程序员如何用屏幕阅读器读代码写代码](https://quin.fyi/posts/what-code-looks-like.html) ⭐️ 7.0/10
+### [1Password 因虚假面试遭入侵，将停用内部 Linux 设备](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662) ⭐️ 7.0/10
 
-一位盲人程序员在个人博客中详细记录了自己如何借助屏幕阅读器（把界面文字转成语音的辅助软件）和命令行工具阅读、编写代码。文章的重点是具体工作方式，而非某个新发布的产品或技术突破。评论区里，其他盲人工程师也分享了各自的屏幕阅读器选择和工具链经验。
+密码管理器厂商 1Password 宣布，将停用公司内部使用的 Linux 电脑。起因是一名员工在虚假求职面试中被诱导，让攻击者从外部远程连入一台安全设置不完整的 Linux 电脑，随后公司遭到入侵。这项决定针对公司内部办公电脑，不是面向普通用户的密码管理服务。
 
-hackernews · mwcampbell · 12月19日 14:10 · [社区讨论](https://news.ycombinator.com/item?id=50965110)
+hackernews · taubek · 12月19日 15:15 · [社区讨论](https://news.ycombinator.com/item?id=50965782)
 
-**「背景」** 屏幕阅读器通常把图形界面里的控件直接转成语音；Emacspeak 则采用另一条路径，它是基于 Emacs 编辑器的语音界面和音频桌面，而不是逐项朗读图形控件。对读代码的人来说，这种把编辑器内容组织成语音输出的思路，可以作为理解不同无障碍工具链差异的参照。
+**「事件经过」** 据公开报道，这起入侵还导致内部源代码和客户数据被窃取。更早的经过是，员工在假面试中运行了对方提供的恶意编程测试，而涉事 Linux 电脑只安装了公司要求的部分安全工具。
 
-**「影响」** 对依赖屏幕阅读器逐行听取代码的开发者来说，终端和编辑器如果只靠颜色、缩进或图形位置表达结构，会直接影响定位代码的效率。因此工具输出需要保持清晰、可按行朗读的结构，关键状态不能只用视觉线索表示。
+**「对其他企业的影响」** 对其他使用 Linux 办公的企业，这意味着不能只检查这一台电脑：需要确认其他 Linux 电脑是否也只装了部分安全工具，并用防火墙等技术手段阻断外部远程连接。相关行业文章指出，面向 Linux 的移动设备管理（MDM，即集中设置和监控员工电脑、手机安全的软件）长期不如 Mac 和 Windows 成熟，企业要么投入更多人力逐台配置，要么改用更容易统一管理的设备。
 
-**「社区讨论」** 评论中，一位自称全盲的 AI 研究者说自己的流程与作者相近，但因从小习惯 JAWS 的按键和功能而继续使用它，并已开始做一个开源的 JAWS 重实现。还有人回忆 Google 工程师 TV Raman 的 Emacspeak 设置，称其把语音高度压缩到只剩词前缀，当时留下了深刻印象。
+**「社区讨论」** 评论区对责任归属有分歧：有评论认为根本问题是公司没有用防火墙等技术手段阻断外部远程连接，不能只靠员工记住政策；也有人追问开发者为何把登录公司电脑的账号和密钥放在个人电脑上。还有评论认为 Mac 同样能被远程登录，不应把问题简单归咎于 Linux，但 1Password 必须马上处理同批 Linux 电脑安全设置不完整的普遍风险。
 
 <details><summary>参考链接</summary>
 <ul>
-<li>Emacspeak - Wikipedia</li>
-<li>Beautiful Code - Emacspeak</li>
-<li><a href="https://codingblindtech.com/blog/software-engineering-for-the-visually-impaired/">Software Engineering with a Screen Reader | Coding Blind Tech</a></li>
+<li>1Password To Ditch Corporate Linux Devices After Fake Bogus Job Interview Led To Breach - Slashdot</li>
+<li>1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft</li>
+<li>1Password ditches corporate Linux devices after bogus job interview breach | LavX News</li>
+<li><a href="https://www.venn.com/learn/mobile-device-management/">Mobile Device Management (MDM) Basics and Top 10 Solutions in ...</a></li>
+<li><a href="https://fleetdm.com/articles/security-baselines-for-linux">Fleet | Security baselines for Linux: closing the gap on ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#无障碍开发`, `#屏幕阅读器`, `#开发者工具`, `#软件工程实践`, `#开源工具`
+**标签**: `#网络安全`, `#Linux`, `#社会工程学攻击`, `#企业终端管理\(MDM\)`, `#开源生态`
+
+---
+
+<a id="item-tech-news-4"></a>
+### [别按 Claude API 费率付费：订阅与便宜模型](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) ⭐️ 7.0/10
+
+博主 lukasschwab 发表文章，讨论按用量计费的 Claude API（应用程序编程接口）为什么会让高频使用者付出较高成本。文章把按实际调用量收费的 API 与包月订阅、价格更低的模型放在一起比较，并提出改用更便宜模型或购买订阅套餐来降低成本。文章发布后在 Hacker News 获得 655 分和 298 条评论，讨论很快集中到一个问题：这些价格对比所用的“每任务成本”能不能代表真实工作。
+
+hackernews · lukasschwab · 12月19日 22:47 · [社区讨论](https://news.ycombinator.com/item?id=50971112)
+
+**「背景」** 这类比较常引用 Artificial Analysis 的“每任务成本”指标：它统计完成一道 Intelligence Index 评测题的平均美元花费，计算时包括模型读入的内容、可复用的缓存、内部推理和最终回答等计费项。Intelligence Index 是 Artificial Analysis 用来给模型能力打分的测试集，因此这个数字反映的是测试题场景下的平均花费，不是某个应用长期运行的真实账单。
+
+**「影响」** 对准备从 Claude API 迁到包月套餐的开发者来说，不能只看月费是否更低：Claude 的订阅从免费版到每月 200 美元的 Max 20x 不等，Pro 和 Max 套餐按固定月费提供访问，但用量受滚动 5 小时窗口限制；API 则按实际调用量计费。若工作流需要持续调用，应先估算自己会不会撞上订阅限额，再决定是否迁移。
+
+**「社区讨论」** 有评论者质疑，文章依赖 Artificial Analysis 的“每任务成本”，而该指标把“任务”等同于一道基准测试题；模型可能识别出自己在被测试、答题时更用力，真实任务又往往包含多轮对话且变化很大，因此测试结论未必能直接套用到实际工作。另一位评论者称，自己把任务分散到多个包月套餐后，总支出比按量计费低很多且更可预测，只是需要花精力在账号之间调度任务。
+
+<details><summary>参考链接</summary>
+<ul>
+<li>Artificial Analysis Benchmarking Methodology | Artificial Analysis</li>
+<li>AI Model Cost vs. Performance: Cost per Task Benchmarks, Dec 2026</li>
+<li>AI Model Cost per Task: Measured Costs &amp; Intelligence | WhatLLM</li>
+<li>Claude Usage Credits vs Subscription: Cost &amp; Limits (2026)</li>
+<li>Claude pricing in 2026: every plan, API rate, and what it actually costs</li>
+
+</ul>
+</details>
+
+**标签**: `#LLM API 定价`, `#成本优化`, `#AI 经济性`, `#模型路由`, `#开发者工具`
 
 ---
 {% endraw %}
