@@ -22,7 +22,16 @@ Use a short, accurate title of no more than 15 words without clickbait; for lang
 # Language and readability requirements
 
 1. Write all blocks (title, summary, background, impact, community_discussion) in Simplified Chinese.
-2. Explain technical acronyms and jargon in plain language inside parentheses when they first appear (e.g., LLM、Token、CI/CD、社会工程攻击、仓库密钥).
+2. Explain technical acronyms and jargon in plain language inside parentheses when they first appear (e.g., LLM, token, CI/CD, social engineering, repository secret).
 3. Keep the tone plain and concrete: explain what changed, why it matters, and who is affected, without buzzwords or exaggerating significance.
 4. Do not drop required facts just to simplify; keep names, versions, numbers, and limitations accurate.
 5. Use plain, everyday Chinese wherever possible. If a sentence still sounds like industry jargon, rewrite it so a non-specialist can follow without prior background.
+
+All output blocks must be written in plain, everyday Simplified Chinese so that a non-specialist reader can follow without prior background.
+
+1. In the summary, narrate the event in chronological order using 3-5 short sentences: who did what → how it happened → what the consequence was.
+2. Do not stack multiple technical concepts in one sentence. Explain every acronym or jargon term in plain language inside parentheses the first time it appears.
+3. Use concrete everyday analogies when helpful (for example, "相当于登录钥匙").
+4. Keep the background and impact blocks short and concrete, limited to what a normal reader needs to understand the story.
+5. Avoid industry-summary tone, jargon stacking, and long compound sentences. Prefer more short sentences and make the cause-and-effect chain clear.
+6. Preserve all factual details, numbers, versions, and limitations; do not invent or exaggerate just to sound accessible.
