@@ -25,3 +25,4 @@ Use a short, accurate title of no more than 15 words without clickbait; for lang
 2. Explain technical acronyms and jargon in plain language inside parentheses when they first appear (e.g., LLM、Token、CI/CD、社会工程攻击、仓库密钥).
 3. Keep the tone plain and concrete: explain what changed, why it matters, and who is affected, without buzzwords or exaggerating significance.
 4. Do not drop required facts just to simplify; keep names, versions, numbers, and limitations accurate.
+5. Use plain, everyday Chinese wherever possible. If a sentence still sounds like industry jargon, rewrite it so a non-specialist can follow without prior background.
